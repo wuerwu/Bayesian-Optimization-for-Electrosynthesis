@@ -1,0 +1,9 @@
+.venv*/
+.rank-env/
+__pycache__/
+*.py[cod]
+*.log
+/output/
+.DS_Store
+Thumbs.db
+~$*

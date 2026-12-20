@@ -1,0 +1,8 @@
+si_table,campaign,legacy_table,source_file,standardized_file,rows,targets
+S6,tetralin,S3,TableS3_tetralin_mono_OriginExport.csv,S6_tetralin.csv,30,Yield
+S7,tetralin_multi,S4,TableS4_tetralin_multi_transcribed.csv,S7_tetralin_multi.csv,30,Yield FE
+S12,styrene,S9,TableS9_epoxidation_transcribed.csv,S12_styrene.csv,30,Yield FE
+S13,cleavage,S10,TableS10_CCcleavage_transcribed.csv,S13_cleavage.csv,30,Yield FE
+S14,amine,S11,TableS11_AOR_transcribed.csv,S14_amine.csv,30,Yield FE Rate
+S15,tetralin_gp,S12,TableS12_S13_transcribed.csv,S15_tetralin_gp.csv,30,Yield
+S16,tetralin_rf2,S13,TableS12_S13_transcribed.csv,S16_tetralin_rf2.csv,30,Yield

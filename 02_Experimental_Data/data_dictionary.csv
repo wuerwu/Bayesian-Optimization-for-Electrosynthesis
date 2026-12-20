@@ -1,0 +1,19 @@
+field,role,type,unit,tables,definition
+Table,identifier,string,,all,Revised SI table identifier. Combine with Entry for a unique key.
+Entry,identifier,integer,,all,Experiment number in recorded order from 1 to 30 within a campaign.
+CatL,input,decimal,mg,S6 S7 S12 S13 S15 S16,Catalyst loading on the working electrode.
+SubC,input,decimal,mol/L,all,Substrate concentration.
+SolR,input,decimal,v/v,S6 S7 S15 S16,Acetonitrile volume divided by water volume.
+Cation,input,category,,S6 S7 S14 S15 S16,Electrolyte cation. Li or Bu4N for tetralin. K or Na for amine oxidation.
+Anion,input,category,,S6 S7 S12 S15 S16,Electrolyte anion. ClO4 or BF4 for tetralin. Br or Cl or I for styrene.
+T,input,decimal,h,all,Electrolysis time.
+E,input,decimal,V,all,Applied potential versus Ag/AgCl (saturated KCl).
+H2OL,input,decimal,%,S12 S13,Water content in the solvent mixture as tabulated. S12 gives the volume percentage of water.
+EleL,input,decimal,mol/L,S12,Electrolyte concentration.
+Cat,input,category,,S13 S14,Catalyst identity. Ni or Ni-Fe or Ni-Co or Ni-Mn.
+CatB,input,category,,S14,Catalyst support. Carbon denotes carbon paper. Ni foam denotes nickel foam.
+BasC,input,decimal,mol/L,S14,Base concentration as reported in Table S14.
+Yield,response,decimal,%,all,Measured product yield in percentage points.
+FE,response,decimal,%,S7 S12 S13 S14,Measured Faradaic efficiency in percentage points.
+Rate,response,decimal,mmol/(cm^2 h),S14,Area-normalized reaction rate.
+OutOfScriptRange,annotation,string,,S15 S16,E marks a potential outside the S6 script interval of 1.8 to 2.4 V. Blank means no flag.
